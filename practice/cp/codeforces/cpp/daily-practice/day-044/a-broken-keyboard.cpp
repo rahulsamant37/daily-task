@@ -40,19 +40,17 @@ void setup_io() {
 void solve() {
     string s;
     cin >> s;
-    set<char> st;
-    for (int i = 0; i < (int)s.size();) {
+    map<char, bool> mp;
+    for (int i = 0; i < sz(s);) {
         int j = i;
-        while (j < (int)s.size() && s[i] == s[j]) {
-            j++;
-        }
-        if (j - i == 1) {
-            st.insert(s[i]);
+        while (j < sz(s) && s[i] == s[j]) j++;
+        if ((j - i) % 2 == 1) {
+            mp[s[i]] = true;
         }
         i = j;
     }
-    for (char c : st) {
-        cout << c;
+    for (auto [c, ok] : mp) {
+        if (ok) cout << c;
     }
     cout << endl;
 }
