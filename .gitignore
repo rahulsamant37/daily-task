@@ -220,3 +220,30 @@ output*.txt
 
 # PDF documents
 *.pdf
+
+# C / C++ build artifacts
+*.o
+*.obj
+*.a
+*.la
+*.lo
+*.dylib
+*.dll
+*.pdb
+*.dSYM/
+
+# CMake / Ninja / CTest / clangd
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+.clangd/
+*.ninja
+.ninja_deps
+.ninja_log
+install_manifest.txt
